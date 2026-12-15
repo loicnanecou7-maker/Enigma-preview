@@ -576,3 +576,9 @@ footer button{margin:5px 8px 5px 0}
 .cover-image{z-index:1}
 .cover span,.cover>b{z-index:2}
 .detailhero{background-size:cover!important;background-position:center!important}
+
+@media(max-width:650px){
+ .top{height:72px;padding:0 14px}
+ .top nav{top:72px}
+ .detail .tabs{top:72px}
+}

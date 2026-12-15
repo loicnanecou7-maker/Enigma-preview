@@ -61,7 +61,7 @@ body{background:var(--paper);color:var(--ink)}
 .main{max-width:1260px;padding:70px 28px 100px}
 .main h1{font-size:64px;letter-spacing:-1px}
 .main>label,.intro label,.secthead label{letter-spacing:2.5px}
-.detailhero{min-height:310px;background:radial-gradient(circle at 80% 45%,rgba(167,123,56,.18),transparent 30%),linear-gradient(110deg,#202b35,#303c45)!important;padding:48px}
+.detailhero{min-height:310px;background:radial-gradient(circle at 80% 45%,rgba(167,123,56,.18),transparent 30%),linear-gradient(110deg,#202b35,#303c45);padding:48px}
 .detailhero h1{font-size:52px;max-width:780px}
 .detailhero p{font-size:14px;max-width:700px}
 .layout{gap:54px;padding-top:48px}
@@ -570,3 +570,9 @@ footer button{margin:5px 8px 5px 0}
 
 .latest-open-button{display:inline-flex;align-items:center;gap:6px;border:1px solid #d8c49c;border-radius:6px;background:#fbf8f1;color:#755a2d;padding:8px 11px;font-size:10px;font-weight:800;cursor:pointer;margin-top:8px}
 .latest-open-button:hover{background:#f0e7d5}
+
+/* Let the dossier's own photographic cover show through */
+.cover:after{display:none!important}
+.cover-image{z-index:1}
+.cover span,.cover>b{z-index:2}
+.detailhero{background-size:cover!important;background-position:center!important}

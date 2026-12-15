@@ -555,3 +555,10 @@ footer button{margin:5px 8px 5px 0}
  .clue-modal h2{padding-right:20px}
  .open-clue-button{min-height:40px}
 }
+
+/* Compact, consistent top navigation */
+.top nav{align-items:center}
+.top nav .nav-price{color:#e4c783;font-weight:800}
+.head-actions .demo-header{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 15px;border:1px solid #b89456;border-radius:6px;color:#f0d79f;background:rgba(185,148,86,.12);font-size:11px;font-weight:800}
+.head-actions .demo-header:hover{background:#b89456;color:#101b2d}
+@media(max-width:650px){.head-actions{gap:9px}.head-actions .demo-header{min-height:35px;padding:0 10px;font-size:10px}.top nav{gap:14px}.top nav button{font-size:12px!important}}

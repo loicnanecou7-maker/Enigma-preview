@@ -582,3 +582,11 @@ footer button{margin:5px 8px 5px 0}
  .top nav{top:72px}
  .detail .tabs{top:72px}
 }
+
+.book-clue-link{display:flex;width:100%;gap:10px;align-items:flex-start;text-align:left;border:0;border-bottom:1px solid #eee9df;background:transparent;padding:12px 0;color:#354252;cursor:pointer}
+.book-clue-link>b{font:18px var(--serif);color:#b18d4d}
+.book-clue-link>span{display:grid;gap:6px;flex:1}
+.book-clue-link strong{font-size:12px}
+.book-clue-link small{font-size:10px;line-height:1.55;color:#748091}
+.book-clue-link>svg{color:#98783f;flex-shrink:0}
+.book-clue-link:hover strong{color:#98743d}

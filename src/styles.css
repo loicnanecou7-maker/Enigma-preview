@@ -518,3 +518,40 @@ footer b{letter-spacing:4px}
 footer button{margin:5px 8px 5px 0}
 @media(max-width:800px){.case-control-deck{margin:16px 0 24px;padding:20px 16px;border-radius:13px}.case-control-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.case-control-grid button{padding:13px 10px;gap:8px}.case-control-grid button strong{font-size:12px}.case-control-grid button small{font-size:9px}.case-control-paywall{align-items:flex-start;flex-direction:column}.detail .tabs{top:64px}.locked-clue-preview,.latest-research{padding:17px}.latest-facts b{font-size:24px}}
 @media(max-width:390px){.case-control-grid{grid-template-columns:1fr}.case-control-grid button{padding:13px}.latest-facts{gap:6px}.latest-facts>div{padding:11px 8px}.latest-facts small{font-size:8px}}
+
+
+/* ENIGMA interaction & catalogue polish */
+.cover{position:relative;overflow:hidden}
+.cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;transition:transform .45s ease}
+.cover:hover .cover-image{transform:scale(1.045)}
+.cover span,.cover>b{position:relative;z-index:1}
+.locked-clue-row{width:100%;border:0;background:transparent;text-align:left;cursor:pointer;font:inherit;transition:background .2s ease,padding .2s ease}
+.locked-clue-row:hover{background:#f8f5ef;padding-left:10px;padding-right:10px}
+.locked-row-action{display:flex;align-items:center;gap:7px;color:#98783f;font-size:10px;font-weight:700;white-space:nowrap}
+.open-clue-button{display:inline-flex;align-items:center;gap:7px;border:1px solid #d8c49c;background:#fbf8f1;color:#755a2d;border-radius:6px;padding:9px 12px;font-size:11px;font-weight:700;cursor:pointer;margin:3px 0 12px}
+.open-clue-button:hover{background:#f0e7d5}
+.clue-overlay{z-index:1002}
+.clue-modal{max-width:720px;width:min(720px,calc(100vw - 28px));max-height:88vh;overflow:auto;text-align:left}
+.clue-modal h2{font:clamp(25px,4vw,36px) var(--serif);line-height:1.15;margin:12px 0}
+.clue-modal>p,.clue-modal-section p{font-size:13px;line-height:1.75;color:#526174}
+.clue-modal-kind{font-size:11px!important;color:#98783f!important}
+.clue-modal-section{border-top:1px solid #ece6dc;padding:13px 0}
+.clue-modal-section small{font-size:9px;letter-spacing:1px;color:#98783f;font-weight:800}
+.clue-modal-section p{margin:7px 0 0}
+.clue-modal-source{display:inline-block;margin:12px 0;color:#8b6a33;font-size:12px;font-weight:700}
+.clue-paywall{margin-top:20px;padding:20px;border-radius:12px;background:#f7f3eb;border:1px solid #e8dfce;display:grid;gap:12px}
+.clue-paywall>svg{color:#98783f;width:27px;height:27px}
+.clue-paywall strong{font:20px var(--serif);color:#18263a}
+.clue-paywall p{font-size:13px;line-height:1.7;color:#5e6977;margin:0}
+.modal-price-block{margin:16px 0;padding:16px 18px;background:#f6f1e7;border:1px solid #e7dcc8;border-radius:10px}
+.modal-price{display:block;font:42px var(--serif);color:#18263a;line-height:1.1}
+.modal-price-block p{font-size:12px;line-height:1.65;color:#647183;margin:8px 0 0}
+.modal{max-height:88vh;overflow:auto}
+@media(max-width:720px){
+ .cover{height:190px}
+ .locked-row-action{font-size:0}
+ .locked-row-action svg{width:18px;height:18px}
+ .clue-modal{padding:22px 18px}
+ .clue-modal h2{padding-right:20px}
+ .open-clue-button{min-height:40px}
+}
